@@ -1,94 +1,170 @@
-<!-- TODO: trocar pelo banner/logo quando a identidade visual estiver pronta -->
 <div align="center">
 
-# `</>` CodePoint
+  <img src="https://lh3.googleusercontent.com/a/ACg8ocJ-YDcz9E1QQPPXTrEXxs0BhoEF_FIcAkid9pAvQClqR17nMpY=s288-c-no" width="76" alt="Code Point Logo" />
 
-<!-- Texto animado (readme-typing-svg). Para mudar as frases, edite o que vem depois de "lines=", separando por ";" e usando "+" no lugar de espaço. -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1200&color=7C3AED&center=true&vCenter=true&width=640&height=40&lines=Grandes+ideias+n%C3%A3o+precisam+ficar+s%C3%B3+no+papel.;Software+sob+medida+para+o+seu+neg%C3%B3cio.;Cuidado+de+verdade+com+cada+cliente." alt="Grandes ideias não precisam ficar só no papel." />
+  # Code Point
 
-*A gente escuta o seu negócio, entende o seu problema e constrói o software que cabe nele.*
+  **Software sob medida. Construído para durar.**
 
-![Status](https://img.shields.io/badge/status-em_constru%C3%A7%C3%A3o-orange?style=flat-square)
-![Projetos](https://img.shields.io/badge/projetos-em_andamento-success?style=flat-square)
-![Feito com](https://img.shields.io/badge/feito_com-%E2%9D%A4%EF%B8%8F_e_Redbull-blueviolet?style=flat-square)
+  Transformamos ideias e processos em soluções digitais que fazem sentido para o seu negócio.
+
+  <br />
+
+  [Website](https://codepoint-tech.com.br) · [Projetos](https://codepoint-tech.com.br/cases) · [Diagnóstico](https://codepoint-tech.com.br/diagnostico) · [Contato](mailto:atendimento.codepoint@gmail.com)
+
+  <br />
+
+  ![Status](https://img.shields.io/badge/status-ativa-561f84?style=flat-square)
+  ![Desenvolvimento](https://img.shields.io/badge/software-sob%20medida-561f84?style=flat-square)
 
 </div>
 
-## 👋 Quem somos
+---
 
-Somos a **CodePoint**, uma software house de dois sócios que acredita que tecnologia boa é a que resolve o problema de quem usa, não a que impressiona só quem programou.
+## Sobre a Code Point
 
-Já estamos trabalhando com clientes reais e, ao mesmo tempo, construindo a base da empresa. A casa está sendo construída com a gente morando nela. 🏗️
+Somos uma empresa de engenharia de software focada em desenvolver soluções digitais alinhadas às necessidades reais de cada negócio.
 
-<!-- Fotos recortadas em círculo pelo images.weserv.nl (o GitHub não aceita CSS no README). Para trocar uma foto, mude só o valor depois de "url=". -->
-<!-- Sem <table>: o GitHub desenha borda em toda tabela e não dá para remover. Imagens soltas ficam sem moldura. -->
-<p align="center">
-  <img src="https://images.weserv.nl/?url=https://github.com/user-attachments/assets/56685d83-cc33-4161-a14d-c6d5fafbdc66&w=400&h=400&fit=cover&a=attention&mask=circle" width="150" align="middle" alt="CTO da CodePoint" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://images.weserv.nl/?url=https://github.com/user-attachments/assets/e80df85b-84dd-4f40-8a89-87017d2dbc9c&w=500&h=500&fit=cover&a=attention&mask=circle" width="210" align="middle" alt="Os dois sócios da CodePoint" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://images.weserv.nl/?url=https://github.com/user-attachments/assets/b2d6be83-1f49-4407-85d5-4a56e11c3039&w=400&h=400&fit=cover&a=attention&mask=circle" width="150" align="middle" alt="CEO da CodePoint" />
-</p>
+Trabalhamos próximos aos nossos clientes, entendendo seus desafios antes de propor qualquer solução. Da primeira ideia à evolução de um produto já existente, buscamos construir tecnologia útil, confiável e preparada para crescer.
 
-<p align="center">
-  <b>Stefani</b>, CTO &nbsp;·&nbsp; <b>Luvizotto & Borges</b> &nbsp;·&nbsp; <b>Jonatas</b>, CEO
-</p>
+**Nosso trabalho é transformar problemas em soluções.**
 
-## 🛠️ O que fazemos
+## Quem está por trás
 
-Criamos software sob medida para **pequenos e médios negócios** e **profissionais autônomos**:
+Os projetos são conduzidos diretamente pelos sócios, unindo desenvolvimento, qualidade e visão de produto em cada etapa.
 
-- 🌐 **Sites e plataformas** que apresentam bem o seu trabalho
-- ⚙️ **Sistemas sob medida** para organizar a rotina do seu negócio
-- 🔗 **Integrações** entre sistemas que hoje não conversam entre si
-- 🔧 **Manutenção e evolução** de sistemas que já existem
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <img src="https://images.weserv.nl/?url=github.com/user-attachments/assets/b2d6be83-1f49-4407-85d5-4a56e11c3039&w=220&h=220&fit=cover&mask=circle" width="130" alt="Jonatas Borges" />
+        <br />
+        <strong>Jonatas Borges</strong>
+        <br />
+        <sub>CEO · QA & Desenvolvedor</sub>
+      </td>
+      <td align="center" width="50%">
+        <img src="https://images.weserv.nl/?url=github.com/user-attachments/assets/56685d83-cc33-4161-a14d-c6d5fafbdc66&w=220&h=220&fit=cover&mask=circle" width="130" alt="Stefani Luvizotto" />
+        <br />
+        <strong>Stefani Luvizotto</strong>
+        <br />
+        <sub>CTO · Desenvolvedora Fullstack</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+---
 
-## 🤝 Como trabalhamos
+## O que desenvolvemos
 
-1. **☕ Conversa:** ouvimos o seu negócio e o que você quer resolver.
-2. **🧭 Proposta:** um plano claro, com etapas e prazos, sem letra miúda.
-3. **🔨 Construção:** entregas em partes, para você acompanhar e opinar no caminho.
-4. **🚀 Entrega:** o sistema vai ao ar testado e você aprende a usá-lo.
-5. **🌱 Acompanhamento:** ficamos por perto para ajustar e evoluir.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Produtos digitais</h3>
+      MVPs, plataformas SaaS e produtos digitais, da concepção à evolução.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Sistemas e plataformas web</h3>
+      Sistemas personalizados, portais, dashboards, áreas logadas e APIs.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Automação e integrações</h3>
+      Integrações entre serviços, webhooks, ERPs, WhatsApp e automação de processos.
+    </td>
+    <td width="50%" valign="top">
+      <h3>Sites e landing pages</h3>
+      Sites institucionais e páginas focadas em performance, SEO e experiência.
+    </td>
+  </tr>
+</table>
 
-O nosso diferencial é o **cuidado com o cliente**: você não é um número de ticket.
+## Tecnologias
 
-## 📦 Projetos entregues
-
-### 🚗 [Serra Experience](https://www.serraexperience.com.br)
-Plataforma de motoristas particulares verificados em Nova Friburgo e na Serra Carioca, com transfers, city tours e viagens personalizadas. O cliente pede orçamento direto pelo site.
-
-### 🏡 [Sucesso Temporada e Turismo](https://www.sucessotemporada.com.br)
-Plataforma de aluguel de imóveis por temporada, com propriedades verificadas e acompanhamento durante a estadia. Conecta hóspedes e proprietários.
-
-
-## 📬 Vamos conversar?
-
-Tem uma ideia ou um sistema que precisa de ajuda? A primeira conversa é por nossa conta. ☕
-
-<!-- TODO: descomentar e preencher quando tiver os dados reais
-
-- 📧 **E-mail:** [contato@seudominio.com.br]
-- 💬 **WhatsApp:** [(00) 00000-0000]
-- 🌐 **Site:** [https://seudominio.com.br]
-- 💼 **LinkedIn:** [link da empresa]
-- 📸 **Instagram:** [@seuperfil]
-
--->
-
+Utilizamos ferramentas adequadas ao contexto de cada projeto, priorizando qualidade, manutenção e escalabilidade.
 
 <div align="center">
 
-**CodePoint** · Software sob medida, feito com cuidado.
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,flutter,nodejs,postgres,docker,git&theme=dark" alt="Tecnologias utilizadas" />
 
-<!-- <sub>© 2026 CodePoint. Todos os direitos reservados.</sub> -->
+  <br />
+
+   <sub>TypeScript · React · Next.js · Flutter · Node.js · PostgreSQL · Docker · Git · CI/CD</sub>
+
+</div>
+
+---
+
+## Como trabalhamos
+
+Um processo transparente, com participação próxima do cliente em todas as etapas.
+
+| Etapa | O que acontece |
+|:--:|---|
+| **01** | **Diagnóstico** — entendemos o negócio, os objetivos e os desafios. |
+| **02** | **Arquitetura e proposta** — definimos a solução, o escopo e as prioridades. |
+| **03** | **Desenvolvimento** — construímos em ciclos, com acompanhamento e validações. |
+| **04** | **Entrega** — realizamos testes, ajustes e publicação. |
+| **05** | **Evolução** — acompanhamos a solução e planejamos melhorias. |
+
+## Projetos
+
+Algumas soluções que representam nosso trabalho.
+
+### ATS Perícias
+
+Plataforma de atendimento digital para perícias técnicas, organizando o direcionamento das demandas por especialidade e permitindo o acompanhamento dos atendimentos.
+
+`Plataforma web` `Área do cliente` `Fluxo de atendimento`
+
+[Conheça os projetos →](https://codepoint-tech.com.br/cases)
+
+### Sucesso Temporada & Turismo
+
+Plataforma de reservas de imóveis por temporada, com catálogo de propriedades, busca por destino e número de hóspedes e páginas individuais para cada imóvel.
+
+`Plataforma web` `Busca e filtros` `Catálogo de imóveis`
+
+[Visitar plataforma →](https://www.sucessotemporada.com.br)
+
+---
+
+## O que valorizamos
+
+- **Proximidade:** contato direto com quem planeja e desenvolve.
+- **Transparência:** escopo, prioridades e andamento sempre claros.
+- **Qualidade:** testes, documentação e atenção à experiência de uso.
+- **Autonomia:** o código e os acessos pertencem ao cliente.
+- **Evolução:** soluções pensadas para acompanhar o crescimento do negócio.
+
+## Vamos construir algo?
+
+Tem uma ideia, um processo que precisa melhorar ou um sistema que já não acompanha seu negócio?
+
+Vamos conversar sobre a solução.
+
+<div align="center">
+
+  <a href="https://codepoint-tech.com.br/diagnostico">
+    <img src="https://img.shields.io/badge/INICIAR_DIAGNÓSTICO-561f84?style=for-the-badge" alt="Iniciar diagnóstico" />
+  </a>
+  <a href="https://wa.me/5521974657820">
+    <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="mailto:atendimento.codepoint@gmail.com">
+    <img src="https://img.shields.io/badge/E--MAIL-555555?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
+
+  <br /><br />
+
+  <sub>Atendimento em todo o Brasil · Presencial em Saquarema, Nova Friburgo e Rio de Janeiro.</sub>
+
+  <br /><br />
+
+  **Code Point** · Engenharia de software
+
+  <sub>© Code Point. Todos os direitos reservados.</sub>
 
 </div>
