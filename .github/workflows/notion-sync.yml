@@ -1,0 +1,35 @@
+name: Sincronizar com o Notion (reutilizável)
+
+on:
+  workflow_call:
+    secrets:
+      NOTION_TOKEN:
+        required: true
+      NOTION_USERS:
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          repository: sociedadeDosDevs/.github
+          sparse-checkout: scripts
+          persist-credentials: false
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - run: node scripts/notion-sync.mts
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_USERS: ${{ secrets.NOTION_USERS }}
+          # IDs das bases (não são credenciais: sem o token não dão acesso)
+          NOTION_TASKS_ID: 441e49ef-b4a0-812e-a19e-000bb7a273d2
+          NOTION_PROJECTS_ID: 441e49ef-b4a0-8167-b3e5-000b9e7a7ab0
